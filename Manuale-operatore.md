@@ -25,7 +25,7 @@ Indicazione pratica:
 ## 4. Tipi di contenuto principali
 Nel menu di amministrazione puoi trovare (nomi variabili in base alla lingua):
 - [Persone](./Persone)
-- Progetti
+- [Progetti](./Progetti)
 - News / Notizie
 - Eventi
 - Luoghi

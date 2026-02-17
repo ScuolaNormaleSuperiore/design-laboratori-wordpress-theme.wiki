@@ -25,11 +25,11 @@ Indicazione pratica:
 
 ## 4. Tipi di contenuto principali
 Nel menu di amministrazione puoi trovare (nomi variabili in base alla lingua):
-- [Persone](./01-Persone)
-- [Progetti](./02-Progetti)
-- [Notizie](./03-News-Notizie)
-- [Eventi](./04-Eventi)
-- [Luoghi](./05-Luoghi)
+- [Persone](01‐Persone)
+- [Progetti](02‐Progetti)
+- [Notizie](03‐News-Notizie)
+- [Eventi](04‐Eventi)
+- [Luoghi](05-Luoghi)
 - Pubblicazioni
 - Brevetti
 - Spin-off

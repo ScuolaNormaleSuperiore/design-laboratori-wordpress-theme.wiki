@@ -26,7 +26,7 @@ Indicazione pratica:
 Nel menu di amministrazione puoi trovare (nomi variabili in base alla lingua):
 - [Persone](./Persone)
 - [Progetti](./Progetti)
-- [News / Notizie] (./News-Notizie)
+- [Notizie] (./News-Notizie)
 - Eventi
 - Luoghi
 - Pubblicazioni

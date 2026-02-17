@@ -110,6 +110,7 @@ Nelle opzioni tema (`dli_options > Brevetti`) sono presenti i campi:
 
 Configurazioni aggiuntive:
 - in `dli_options > IRIS` e' disponibile la sezione di integrazione/import `IRIS AP Brevetti` (abilitazione, endpoint, credenziali, schedulazione, modalita' import e gestione elementi esistenti).
+- l'import puo' essere eseguito anche manualmente tramite endpoint REST protetto da autenticazione: `/wp-json/custom/v1/iris-ap-brevetti-import`.
 
 ## 11. Check-list rapida prima della pubblicazione
 - `Titolo` valorizzato

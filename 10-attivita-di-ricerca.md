@@ -4,6 +4,13 @@
 Questo manuale descrive il content type `Attivita' di ricerca` del tema, come e' strutturato e come gestirlo nel backoffice WordPress: creazione, modifica, cancellazione, tassonomie e contenuti correlati.
 
 ## 2. Che cos'e' il content type
+Attività di ricerca funziona come contenitore tematico che aggrega più contenuti di tipo Progetto sotto uno stesso ambito scientifico.
+
+In pratica:
+- ogni attività di ricerca rappresenta una linea/area;
+- i progetti vengono collegati a quella attività (campo Elenco indirizzi di ricerca correlati nei progetti);
+- nella scheda dell’attività si ottiene una vista unificata dei progetti collegati (e dei relativi contenuti associati, es. eventi/notizie).
+
 Nel tema, le attivita' di ricerca sono implementate come content type `Indirizzo di ricerca` (slug tecnico `indirizzo-di-ricerca`).
 
 Caratteristiche principali:

@@ -111,7 +111,7 @@ Regole operative:
 - Collega correttamente le traduzioni tra loro.
 - Verifica che menu e pagine principali siano presenti in entrambe le lingue.
 
-## 11. Import dati (se abilitato)
+## 11. Import dati e integrazioni (se abilitato)
 Sono previsti import:
 - Eventi da Indico
 - Brevetti da IRIS
@@ -124,6 +124,18 @@ Uso consigliato:
 Riferimenti utili:
 - `DOC/Import brevettiI da RIS.md`
 - `DOC/Schema-Import-Eventi.drawio.pdf`
+
+Sono previste integrazioni:
+- Web Analytics Italia
+- Brevo (mail marketing)
+
+Uso consigliato WAI: 
+1. genera il codice di monitoraggio su Web Analytics Italia
+2. inserisci il codice di monitoraggio nella configurazione del sito
+
+Uso consigliato BREVO: 
+1. crea in Brevo la lista dei contatti e i moduli per la Double-OPT IN
+2. inserisci gli id della lista e del modulo nella configurazione del sito
 
 ## 12. Controlli periodici consigliati
 Frequenza settimanale:

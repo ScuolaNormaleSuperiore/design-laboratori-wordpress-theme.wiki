@@ -30,13 +30,13 @@ Nel menu di amministrazione puoi trovare (nomi variabili in base alla lingua):
 - [Notizie](03‐News-Notizie)
 - [Eventi](04‐Eventi)
 - [Luoghi](05-Luoghi)
-- Pubblicazioni
-- Brevetti
-- Spin-off
-- Risorse tecniche
-- Attivita' di ricerca (indirizzi di ricerca)
-- Blog (post WordPress standard)
-- Banner
+- [Pubblicazioni](06-Pubblicazioni)
+- [Brevetti](07-Brevetti)
+- [Spin-off](08-Spin-off)
+- [Risorse tecniche](09-Risorse-tecniche)
+- [Attività di ricerca (indirizzi di ricerca)](10-attivita-di-ricerca)
+- [Blog (post WordPress standard)](11-blog)
+- [Banner](12-banner)
 
 ## 5. Flusso editoriale consigliato
 Per ogni nuovo contenuto:

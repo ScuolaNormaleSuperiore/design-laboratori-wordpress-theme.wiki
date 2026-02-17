@@ -1,103 +1,116 @@
 # Manuale Gestione Contenuti Progetti
 
-## 1. Obiettivo del manuale
-Questo manuale definisce come creare, aggiornare e mantenere i contenuti dei progetti in modo coerente, leggibile e riutilizzabile nel sito.
+## 1. Scopo
+Questo manuale descrive il content type `Progetto` del tema, come e' strutturato e come gestirlo nel backoffice WordPress: creazione, modifica, cancellazione, tassonomie e contenuti correlati.
 
-## 2. Ambito
-Il manuale si applica ai contenuti di tipo progetto e ai relativi elementi editoriali:
-- titolo e sottotitolo
-- descrizione breve e descrizione estesa
-- obiettivi, attività, risultati
-- media allegati (immagini, documenti, link)
-- metadati (stato, date, referenti, tag/categorie)
+## 2. Dove si gestisce nel backoffice
+- Menu principale: `Progetti`.
+- Azioni disponibili:
+1. `Progetti > Aggiungi un Progetto`
+2. `Progetti > Tutti i Progetti`
+3. Apertura della singola scheda per modifica rapida o completa.
 
-## 3. Ruoli e responsabilita'
-- `Autore contenuto`: redige il testo e raccoglie i materiali.
-- `Revisore editoriale`: verifica chiarezza, completezza e coerenza.
-- `Referente tecnico`: valida accuratezza dei dati progettuali.
-- `Pubblicatore`: effettua pubblicazione e controlli finali.
+## 3. Come e' fatto il content type Progetto
+- Slug tecnico post type: `progetto`.
+- Tipo: pubblico, visibile nel menu admin.
+- Supporta i campi nativi WordPress:
+1. `Titolo`
+2. `Contenuto` (editor principale, usato come descrizione estesa)
+3. `Immagine in evidenza`
+- Tassonomia associata: `Tag` standard WordPress (`post_tag`).
+- E' gerarchico (`hierarchical = true`): tecnicamente puo' avere padre/figlio, ma normalmente si usa come contenuto singolo.
 
-## 4. Struttura standard di una scheda progetto
-Ogni progetto deve includere almeno:
-1. `Titolo`: chiaro, breve, senza acronimi non spiegati.
-2. `Abstract`: 3-5 righe che riassumono scopo e impatto.
-3. `Contesto`: problema/esigenza da cui nasce il progetto.
-4. `Obiettivi`: elenco puntuale e misurabile.
-5. `Attivita'`: cosa e' stato fatto, con metodo e tempi.
-6. `Risultati`: output concreti, indicatori o evidenze.
-7. `Informazioni operative`: periodo, partner, responsabili, contatti.
-8. `Materiali correlati`: link a pubblicazioni, eventi, risorse.
+## 4. Campi principali della scheda Progetto (ACF)
+Nel box `Campi Progetto` sono presenti i seguenti campi.
 
-## 5. Linee guida editoriali
-- Scrivere in linguaggio semplice e preciso.
-- Preferire frasi brevi e verbi attivi.
-- Usare terminologia consistente tra progetti simili.
-- Evitare duplicazioni: se un contenuto e' gia' presente altrove, collegarlo invece di copiarlo.
-- Inserire date in formato uniforme (`GG/MM/AAAA` oppure `AAAA-MM-GG`, ma uno solo in tutto il sito).
+### 4.1 Campi obbligatori
+- `Descrizione breve` (max 255 caratteri)
+- `Data fine`
 
-## 6. Workflow di pubblicazione
-1. `Raccolta input`: testi, immagini, dati, fonti.
-2. `Bozza`: compilazione completa della scheda progetto.
-3. `Revisione`: controllo editoriale + tecnico.
-4. `Validazione`: approvazione del referente.
-5. `Pubblicazione`: messa online con verifica rendering.
-6. `Monitoraggio`: controllo periodico e aggiornamenti.
+### 4.2 Campi informativi e di stato
+- `Data inizio`
+- `Priorita` (numero, default `0`; usata per ordinamento elenco)
+- `Archiviato` (se attivo, il progetto sparisce dalla pagina "I progetti" e va in "Archivio progetti")
+- `Promuovi in home`
+- `Promuovi in carousel`
+- `Url` (sito web esterno del progetto)
 
-## 7. Gestione aggiornamenti
-- Definire una cadenza minima di revisione (es. trimestrale).
-- Aggiornare subito in caso di variazioni critiche (stato progetto, team, risultati, scadenze).
-- Mantenere uno storico sintetico delle modifiche rilevanti.
-- Archiviare i progetti conclusi senza perdere reperibilita'.
+### 4.3 Campi relazionali
+- `Responsabile del progetto` -> relazione con contenuti `Persona`
+- `Persone` -> relazione con contenuti `Persona`
+- `Elenco indirizzi di ricerca correlati` -> relazione con `Indirizzo di ricerca`
+- `Pubblicazioni` -> relazione con `Pubblicazione`
+- `Risorse tecniche` -> relazione con `Risorsa tecnica`
 
-## 8. Relazioni con gli altri contenuti
-La scheda progetto non deve essere un contenitore isolato: deve essere connessa agli altri contenuti del sito per migliorare navigazione e contesto informativo.  
-Ogni progetto dovrebbe avere relazioni esplicite con:
-- `Persone`: responsabile scientifico, team, referenti.
-- `Notizie`: aggiornamenti, milestone, risultati intermedi.
-- `Eventi`: workshop, seminari, presentazioni pubbliche.
-- `Pubblicazioni`: articoli scientifici, report, deliverable.
-- `Risorse tecniche`: dataset, strumenti, documentazione.
-- `Luoghi/Strutture`: sedi operative, laboratori coinvolti.
+### 4.4 Allegati
+- `Allegato 1`
+- `Allegato 2`
+- `Allegato 3`
 
-Regole pratiche:
-- creare link bidirezionali quando possibile (dal progetto e verso il progetto);
-- usare tassonomie condivise (tag/categorie) per evitare contenuti scollegati;
-- verificare periodicamente i link correlati per evitare relazioni obsolete.
+## 5. Inserimento di un nuovo progetto
+1. Aprire `Progetti > Aggiungi un Progetto`.
+2. Compilare `Titolo`.
+3. Scrivere la descrizione estesa nell'editor principale.
+4. Compilare i campi ACF minimi:
+- `Descrizione breve`
+- `Data fine`
+5. Compilare i campi consigliati:
+- `Data inizio`
+- `Priorita`
+- `Responsabile del progetto`
+- `Persone`
+- eventuali relazioni (`Pubblicazioni`, `Risorse tecniche`, `Indirizzi di ricerca`)
+- eventuale `Url`
+6. Assegnare i `Tag` (sono usati come filtro nella pagina pubblica "I progetti").
+7. Impostare `Immagine in evidenza`.
+8. Cliccare `Pubblica`.
 
-## 9. Qualita' e checklist finale
-Prima della pubblicazione verificare:
-- completezza dei campi obbligatori;
-- correttezza ortografica e terminologica;
-- coerenza con format editoriale;
-- presenza e validita' dei link ai contenuti correlati;
-- accessibilita' minima dei media (testo alternativo immagini, titoli significativi).
+## 6. Modifica di un progetto esistente
+1. Aprire `Progetti > Tutti i Progetti`.
+2. Cercare il contenuto e cliccare `Modifica`.
+3. Aggiornare campi testo, relazioni, tag e allegati.
+4. Cliccare `Aggiorna`.
 
-## 10. Template rapido (da copiare)
-```md
-## Titolo progetto
-### Abstract
+Note operative:
+- Se vuoi togliere un progetto dalla lista principale senza eliminarlo, usa `Archiviato`.
+- Se vuoi metterlo in evidenza in homepage/carousel, usa i flag `Promuovi in home` e `Promuovi in carousel`.
 
-### Contesto
+## 7. Cancellazione di un progetto
+1. Aprire la scheda progetto.
+2. Cliccare `Sposta nel cestino`.
+3. Per rimozione definitiva: aprire `Cestino` nel menu Progetti e scegliere `Elimina definitivamente`.
 
-### Obiettivi
-- 
+Nota: la cancellazione rompe eventuali relazioni verso quel progetto da altri contenuti (es. Notizie/Eventi). Prima della cancellazione definitiva verificare i contenuti collegati.
 
-### Attivita'
-- 
+## 8. Tassonomie del content type Progetto
+La tassonomia usata e' solo `Tag` (`post_tag`).
 
-### Risultati
-- 
+Uso pratico:
+- I tag compaiono nella card del progetto e nel dettaglio.
+- La pagina `I progetti` usa i tag come filtro (parametro `level`).
+- Conviene mantenere un set di tag coerente e non duplicato (es. evitare varianti simili dello stesso concetto).
 
-### Informazioni operative
-- Periodo:
-- Responsabile:
-- Partner:
+## 9. Campi correlati in altri content type
+Per costruire relazioni bidirezionali (navigazione migliore), anche `Notizie` e `Eventi` hanno un campo relazione chiamato `Progetto`.
 
-### Contenuti correlati
-- Persone:
-- Notizie:
-- Eventi:
-- Pubblicazioni:
-- Risorse tecniche:
-```
+Flusso consigliato:
+1. Nella scheda Notizia/Evento collega il campo `Progetto`.
+2. Salva o aggiorna Notizia/Evento.
+3. Verifica in frontend che la sezione "Eventi e notizie" del progetto sia valorizzata.
 
+## 10. Configurazioni backoffice della sezione "I Progetti"
+Nelle opzioni tema (`dli_options > Progetti`) sono presenti campi che governano la pagina lista, non la singola scheda:
+- descrizione sezione (IT/EN)
+- modalita' paginazione (`Mostra tutti` / `Attiva paginazione`)
+- numero elementi per pagina
+- etichette filtro tag (IT/EN)
+- visibilita' etichetta "Dettagli del progetto" nella pagina di dettaglio
+
+## 11. Checklist rapida prima della pubblicazione
+- `Titolo` valorizzato
+- `Descrizione breve` valorizzata
+- `Data fine` valorizzata
+- `Tag` coerenti assegnati
+- immagine in evidenza presente
+- relazioni principali compilate (almeno responsabile e persone, se disponibili)
+- stato `Archiviato` coerente con visibilita' desiderata
